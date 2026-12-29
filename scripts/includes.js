@@ -5,7 +5,7 @@ window.gtag = window.gtag || function gtag() {
   window.dataLayer.push(arguments);
 };
 
-if (!document.querySelector(`script[src*="${googleAnalyticsId}"]`)) {
+if (location.hostname === "vanessastrongsoftball.com" && !document.querySelector(`script[src*="${googleAnalyticsId}"]`)) {
   const googleTagScript = document.createElement("script");
   googleTagScript.async = true;
   googleTagScript.src = `https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`;
@@ -34,7 +34,7 @@ window.gtag("config", googleAnalyticsId);
   document.querySelectorAll(".nav a").forEach((link) => {
     const linkPage = link.getAttribute("data-page") || link.getAttribute("href");
 
-    if (linkPage === currentPage) {
+    if (linkPage === currentPage + location.hash) {
       link.setAttribute("aria-current", "page");
     } else {
       link.removeAttribute("aria-current");
