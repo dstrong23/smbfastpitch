@@ -47,10 +47,6 @@ h2 {font-size:clamp(42px,5vw,82px);margin:.38em 0}
 @media(max-width:760px){
  .top {flex-wrap:wrap;padding-block:14px;gap:14px}
  nav {gap:16px}
- .banner {padding-block:10%}
- .banner img {width:69%;object-position:42% center}
- .banner::after {background:linear-gradient(90deg,#151a20 31%,transparent 79%)}
- .banner p {max-width:51%;font-size:15px}
  .stats {display:grid;grid-template-columns:1fr 1fr;row-gap:22px;padding-block:24px}
  .stats div {width:auto}
  .stats div:nth-child(3) {border:0}
@@ -64,15 +60,18 @@ h2 {font-size:clamp(42px,5vw,82px);margin:.38em 0}
 @media(max-width:560px){
  nav {width:100%;justify-content:space-between;gap:4px;font-size:13px}
  nav .btn {padding:.72em}
- main > .banner:not(.home) {padding-top:58%}
- .banner img {width:100%;object-position:center top}
- main > .banner:not(.home) img {height:79%}
- .banner::after {background:linear-gradient(0deg,#151a20 21%,transparent 72%)}
- .banner p {max-width:95%}
 }
 
 /* Leave room for the full pitching motion to the right of the headline. */
-.home {padding-block:6.5%;min-height:56vw}
+/* Match the two page marquees, allowing extra space for enlarged text. */
+section.banner {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  min-height:56vw;
+  padding-block:3%;
+}
 .home img {width:auto;height:100%;left:19%}
 .home::after {background:linear-gradient(90deg,#151a20 19%,#151a20d9 32%,#151a2099 43%,transparent 64%)}
 .home h1 {font-size:11.6vw;margin:.15em 0}
@@ -84,11 +83,12 @@ h2 {font-size:clamp(42px,5vw,82px);margin:.38em 0}
 .skills h3 {font-size:clamp(20px,2.1vw,36px);margin:.5em 0 0;letter-spacing:-.04em}
 .skills p {margin:.3em 0 0;color:#46505c;max-width:38ch}
 @media(max-width:760px){
-  .home {padding-top:61%;padding-bottom:8%}
-  .home img {left:0;width:100%;height:79vw;object-position:40% center}
-  .home::after {background:linear-gradient(0deg,#151a20 calc(100% - 79vw),transparent calc(100% - 38vw))}
-  .home h1 {font-size:15vw;margin:.22em 0}
-  .home p {font-size:18px;max-width:36ch}
+  section.banner {padding-block:61% 6%;min-height:calc(105vw + 166px)}
+  section.banner img {left:0;width:100%;height:79vw;object-position:center}
+  section.home img {object-position:40% center}
+  section.banner::after {background:linear-gradient(0deg,#151a20 calc(100% - 79vw),transparent calc(100% - 38vw))}
+  section.banner h1 {font-size:15vw;margin:.22em 0}
+  .banner p {font-size:18px;max-width:36ch}
   .home .btn {font-size:16px;margin-top:20px}
   .skills {grid-template-columns:1fr;gap:32px}
   .skills img {aspect-ratio:1.45;object-position:center 30%}
