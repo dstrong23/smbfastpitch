@@ -35,7 +35,7 @@ h2 {font-size:clamp(42px,5vw,82px);margin:.38em 0}
 .bottom {border-top:1px solid #ffffff35;font-size:14px}
 .request {max-width:1550px;grid-template-columns:46% 1fr;padding:4% 5%;gap:6%}
 .request .banner {padding:0;align-self:stretch;display:flex;align-items:end;min-height:clamp(560px,50vw,775px)}
-.request img {width:100%;object-position:36% 50%}
+.request img {width:100%;object-position:58% 26%}
 .request .banner::after {background:linear-gradient(0deg,#101820f7, #101820a8 27%,transparent 58%)}
 .request h1 {font-size:clamp(54px,6.1vw,92px);margin:0;padding:0 0 7% 8%}
 .steps {padding:0;list-style:none;margin:2em 0}
