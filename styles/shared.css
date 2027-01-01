@@ -72,8 +72,8 @@ section.banner {
   min-height:56vw;
   padding-block:3%;
 }
-.home img {width:auto;height:100%;left:19%}
-.home::after {background:linear-gradient(90deg,#151a20 19%,#151a20d9 32%,#151a2099 43%,transparent 64%)}
+.home img {width:auto;height:100%;left:29%}
+.home::after {background:linear-gradient(90deg,#151a20 29%,#151a20d9 36%,#151a2099 45%,transparent 64%)}
 .home h1 {font-size:11.6vw;margin:.15em 0}
 .home p {max-width:39vw;font-size:1.85vw}
 .home .btn {margin-top:1.8vw;font-size:1.7vw}
